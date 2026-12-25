@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="logic_controller_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="logic_controller_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="190.001 ns"></ZoomEndTime>
+      <Cursor1Time time="40.473 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="249"></NameColumnWidth>
+      <ValueColumnWidth column_width="101"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="10" />
+   <wvobject fp_name="/logic_controller_tb/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/enable" type="logic">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/input_a" type="logic">
+      <obj_property name="ElementShortName">input_a</obj_property>
+      <obj_property name="ObjectShortName">input_a</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/input_b" type="logic">
+      <obj_property name="ElementShortName">input_b</obj_property>
+      <obj_property name="ObjectShortName">input_b</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/output_y" type="logic">
+      <obj_property name="ElementShortName">output_y</obj_property>
+      <obj_property name="ObjectShortName">output_y</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/passed" type="array">
+      <obj_property name="ElementShortName">passed[31:0]</obj_property>
+      <obj_property name="ObjectShortName">passed[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/failed" type="array">
+      <obj_property name="ElementShortName">failed[31:0]</obj_property>
+      <obj_property name="ObjectShortName">failed[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/expected_output" type="logic">
+      <obj_property name="ElementShortName">expected_output</obj_property>
+      <obj_property name="ObjectShortName">expected_output</obj_property>
+   </wvobject>
+   <wvobject fp_name="/logic_controller_tb/test_vectors" type="array">
+      <obj_property name="ElementShortName">test_vectors[0:15][4:0]</obj_property>
+      <obj_property name="ObjectShortName">test_vectors[0:15][4:0]</obj_property>
+   </wvobject>
+</wave_config>
